@@ -1,0 +1,27 @@
+# Build outputs
+objs/
+**/objs/
+*.o
+*.obj
+*.d
+*.elf
+*.bin
+*.lz4
+*.ufw
+*.fw
+*.hex
+
+# SDK generated files
+download.bat
+isd_config.ini
+jl_isd*.bin
+jl_isd*.fw
+jl_isd*.ufw
+symbol_tbl.*
+*.used
+
+# IDE / temporary files
+*.swp
+*.tmp
+*.bak
+*.log
